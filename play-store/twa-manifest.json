@@ -1,0 +1,45 @@
+{
+  "packageId": "fr.vtceconomies.app",
+  "host": "REMPLACER_PAR_VOTRE_DOMAINE_HTTPS",
+  "name": "VTC-ÉCONOMIES",
+  "launcherName": "VTC-Éco",
+  "display": "standalone",
+  "themeColor": "#030B1E",
+  "themeColorDark": "#030B1E",
+  "navigationColor": "#030B1E",
+  "navigationColorDark": "#030B1E",
+  "navigationDividerColor": "#06183B",
+  "navigationDividerColorDark": "#06183B",
+  "backgroundColor": "#030B1E",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://REMPLACER_PAR_VOTRE_DOMAINE_HTTPS/pwa-512x512.png",
+  "maskableIconUrl": "https://REMPLACER_PAR_VOTRE_DOMAINE_HTTPS/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "Ajouter une dépense",
+      "shortName": "Dépense",
+      "url": "/?screen=add",
+      "chosenIconUrl": "https://REMPLACER_PAR_VOTRE_DOMAINE_HTTPS/pwa-192x192.png"
+    },
+    {
+      "name": "Rappels & fixes",
+      "shortName": "Rappels",
+      "url": "/?screen=reminders",
+      "chosenIconUrl": "https://REMPLACER_PAR_VOTRE_DOMAINE_HTTPS/pwa-192x192.png"
+    },
+    {
+      "name": "Simulateur d'économies",
+      "shortName": "Simulateur",
+      "url": "/?screen=simulator",
+      "chosenIconUrl": "https://REMPLACER_PAR_VOTRE_DOMAINE_HTTPS/pwa-192x192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "fallbackType": "customtabs",
+  "features": {},
+  "orientation": "portrait"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "VTC-PLANNING",
+  "description": "Gestion financière autonome pour chauffeurs VTC : suivi des dépenses véhicule, calculs transparents au km, comparatifs de périodes, fiches multi-véhicules, simulateurs d'économies et rapports mensuels sans frais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

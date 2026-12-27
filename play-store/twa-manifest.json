@@ -1,5 +1,5 @@
 {
-  "packageId": "fr.vtceconomies.app",
+  "packageId": "app.vercel.vtc_economies.twa",
   "host": "REMPLACER_PAR_VOTRE_DOMAINE_HTTPS",
   "name": "VTC-ÉCONOMIES",
   "launcherName": "VTC-Éco",
